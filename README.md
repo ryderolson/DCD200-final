@@ -6,5 +6,5 @@ https://ryderolson.github.io/markdown-practice/<img width="468" height="40" alt=
 ### Reflection 
 Markdown helped me understand that digital writing involves way more than just words. Learning with GitHub and formatting symbols was definitely a challenge for me. Overall, I really liked this class, and I thought that I learned a lot each week. 
 
-## 2. A story Through Sound
+## 2. A Story Through Sound
 
