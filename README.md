@@ -32,3 +32,5 @@ This project taught me how much I overlook stuff when it comes to the world of c
 My final project showed me how digital coding and sewing on a sewing machine are both very similar. I built a football and had it embroidered. 
 <img width="766" height="517" alt="Screenshot 2026-11-21 at 4 57 00 PM" src="https://github.com/user-attachments/assets/ab019945-4e28-478e-95c8-5b13605f701f" />
 (https://www.youtube.com/watch?v=MhQB5klMHNM)
+### Reflection
+This project helped me understand that coding, even though it is online, is very similar to stuff in the real world. Creating a design involves looking at its size, shape, color, and how it looks when it makes its way onto fabric. Working with the design software was my biggest problem in trying to make my stitch. Overall, this was a very fun project to end the class with. 
