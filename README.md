@@ -7,4 +7,6 @@ https://ryderolson.github.io/markdown-practice/<img width="468" height="40" alt=
 Markdown helped me understand that digital writing involves way more than just words. Learning with GitHub and formatting symbols was definitely a challenge for me. Overall, I really liked this class, and I thought that I learned a lot each week. 
 
 ## 2. A Story Through Sound
-
+### Description 
+For this soundscape project, I learned to work with recorded audio and how different sounds can be combined to create something great. 
+https://www.youtube.com/watch?v=-_KuWdg1cLs
