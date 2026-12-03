@@ -12,8 +12,16 @@ For this soundscape project, I learned to work with recorded audio and how diffe
 <img width="1423" height="857" alt="Screenshot 2026-12-03 at 9 26 16 AM" src="https://github.com/user-attachments/assets/04469d65-dd29-4dc5-b762-f014a471aadd" />
 https://www.youtube.com/watch?v=-_KuWdg1cLs
 ### Reflection
-This project helped me think a lot more about how sound can communicate without relying on a picture. Some very important parts of making a good soundscape are recording quality, volume, and the arrangement of sounds. These are all very important. One big challenge that I found while using soundscape was the challenge of using different recordings to make the soundscape better not worse. 
+This project helped me think a lot more about how sound can communicate without relying on a picture. Some very important parts of making a good soundscape are recording quality, volume, and the arrangement of sounds. These are all very important. One big challenge that I found while using soundscape was the challenge of using different recordings to make the soundscape better, not worse. 
 ## Stories Through the Camera
-### My short video project showed me how short videos can communicate a message and a visual story through a screen. This project allowed me to freely make a video and edit it how I would like. 
+### Description
+My short video project showed me how short videos can communicate a message and a visual story through a screen. This project allowed me to freely make a video and edit it how I would like. 
 <img width="1506" height="842" alt="Screenshot 2026-12-03 at 9 44 41 AM" src="https://github.com/user-attachments/assets/2ca30b0f-e558-409c-b392-e1b1dfb4b6a8" />
 https://www.youtube.com/watch?v=W8mobM-KaNg
+### Reflection
+This project helped me understand the importance of editing. If something is edited badly or is filmed really badly, it makes it very hard for people to want to watch it. I learned how to make a clip that has the right camera work, timing, and good audio to attract people to want to watch. A challenge I had when making this video was not being able to come up with any ideas on what to film until late. Overall, it was extremely fun to learn how to edit and make a proper video online. 
+## Bringing Technology to Life
+### Description
+My circuit playground project showed how coding, even on a small device, is so important. I worked with lights, timing, and sounds to make the circuit come to life. 
+
+
