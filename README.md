@@ -11,4 +11,5 @@ Markdown helped me understand that digital writing involves way more than just w
 For this soundscape project, I learned to work with recorded audio and how different sounds can be combined to create something great. 
 <img width="1423" height="857" alt="Screenshot 2026-12-03 at 9 26 16 AM" src="https://github.com/user-attachments/assets/04469d65-dd29-4dc5-b762-f014a471aadd" />
 https://www.youtube.com/watch?v=-_KuWdg1cLs
-
+### Reflection
+This project helped me think a lot more about how sound can communicate without relying on a picture. Some very important parts of making a good soundscape are recording quality, volume, and the arrangement of sounds. These are all very important. One big challenge that I found while using soundscape was the challenge of using different recordings to make the soundscape better not worse. 
