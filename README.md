@@ -15,4 +15,5 @@ https://www.youtube.com/watch?v=-_KuWdg1cLs
 This project helped me think a lot more about how sound can communicate without relying on a picture. Some very important parts of making a good soundscape are recording quality, volume, and the arrangement of sounds. These are all very important. One big challenge that I found while using soundscape was the challenge of using different recordings to make the soundscape better not worse. 
 ## Stories Through the Camera
 ### My short video project showed me how short videos can communicate a message and a visual story through a screen. This project allowed me to freely make a video and edit it how I would like. 
+<img width="1506" height="842" alt="Screenshot 2026-12-03 at 9 44 41 AM" src="https://github.com/user-attachments/assets/2ca30b0f-e558-409c-b392-e1b1dfb4b6a8" />
 https://www.youtube.com/watch?v=W8mobM-KaNg
