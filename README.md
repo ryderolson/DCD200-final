@@ -9,4 +9,6 @@ Markdown helped me understand that digital writing involves way more than just w
 ## 2. A Story Through Sound
 ### Description 
 For this soundscape project, I learned to work with recorded audio and how different sounds can be combined to create something great. 
+<img width="1423" height="857" alt="Screenshot 2026-12-03 at 9 26 16 AM" src="https://github.com/user-attachments/assets/04469d65-dd29-4dc5-b762-f014a471aadd" />
 https://www.youtube.com/watch?v=-_KuWdg1cLs
+
