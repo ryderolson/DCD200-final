@@ -34,3 +34,5 @@ My final project showed me how digital coding and sewing on a sewing machine are
 (https://www.youtube.com/watch?v=MhQB5klMHNM)
 ### Reflection
 This project helped me understand that coding, even though it is online, is very similar to stuff in the real world. Creating a design involves looking at its size, shape, color, and how it looks when it makes its way onto fabric. Working with the design software was my biggest problem in trying to make my stitch. Overall, this was a very fun project to end the class with. 
+## Overall Semester Reflection
+Throughout this semester, I have learned that technology is more than something we use every day. I found out how creative the tool of coding really is. Each project brought on a different challenge, but overall I really enjoyed each one. Coming into this class with not a lot of experience, I feel like now that it is all over, I know so much. 
