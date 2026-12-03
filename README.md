@@ -23,5 +23,6 @@ This project helped me understand the importance of editing. If something is edi
 ## Bringing Technology to Life
 ### Description
 My circuit playground project showed how coding, even on a small device, is so important. I worked with lights, timing, and sounds to make the circuit come to life. 
-
+<img width="4284" height="5712" alt="IMG_2691" src="https://github.com/user-attachments/assets/727959fb-164c-4abe-abb0-3472b2861daf" />
+https://www.youtube.com/watch?v=Gc4rV_9fj8g
 
