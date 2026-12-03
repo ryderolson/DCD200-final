@@ -25,4 +25,10 @@ This project helped me understand the importance of editing. If something is edi
 My circuit playground project showed how coding, even on a small device, is so important. I worked with lights, timing, and sounds to make the circuit come to life. 
 <img width="4284" height="5712" alt="IMG_2691" src="https://github.com/user-attachments/assets/727959fb-164c-4abe-abb0-3472b2861daf" />
 https://www.youtube.com/watch?v=Gc4rV_9fj8g
+### Reflection
+This project taught me how much I overlook stuff when it comes to the world of coding. I learned that there is so much that can go into such a little chip. I learned how to edit color, speed, and timing, helping me make this project. Something that challenged me is that there's so much coding that goes into this project, so it was tough for me to learn everything as fast as I did. 
+## From Digital Design to Physical Creation
+### Description
+My final project showed me how digital coding and sewing on a sewing machine are both very similar. I built a football and had it embroidered. 
+
 
