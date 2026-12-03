@@ -13,3 +13,6 @@ For this soundscape project, I learned to work with recorded audio and how diffe
 https://www.youtube.com/watch?v=-_KuWdg1cLs
 ### Reflection
 This project helped me think a lot more about how sound can communicate without relying on a picture. Some very important parts of making a good soundscape are recording quality, volume, and the arrangement of sounds. These are all very important. One big challenge that I found while using soundscape was the challenge of using different recordings to make the soundscape better not worse. 
+## Stories Through the Camera
+### My short video project showed me how short videos can communicate a message and a visual story through a screen. This project allowed me to freely make a video and edit it how I would like. 
+https://www.youtube.com/watch?v=W8mobM-KaNg
